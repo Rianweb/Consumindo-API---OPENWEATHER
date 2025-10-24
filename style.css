@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #001e42;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    margin: 0;
+}
+
+
+.container {
+    width: 100%;
+    max-width: 24rem;
+    background-color: #052f77;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    color: white;
+    text-align: center;
+}
+
+
+.box-large {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    border-radius: 9999px;
+    padding: 10px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+#cidade {
+    font-size: 20px;
+    flex-grow: 1;
+    padding: 0.75rem 1.25rem;
+    color: #1f2937;
+    outline: none;
+    background: transparent;
+    border: none;
+    border-radius: 9999px;
+    color: #6b7280;
+}
+
+
+#img-pesquisa {
+    height: 50px;
+    width: 50px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+
+#img-pesquisa:hover {
+    transform: scale(1.05);
+}
+
+
+#nome-cidade {
+    font-size: 1.875rem;
+    font-weight: 300;
+    margin-bottom: 0.25rem;
+}
+
+#temperatura {
+    font-size: 4.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.box-small {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+#img-icon {
+    color: #fde047;
+    width: 3rem;
+    height: 3rem;
+}
+
+#previsao {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+
+#umidade {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin: 0;
+}
